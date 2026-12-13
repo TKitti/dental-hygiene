@@ -17,14 +17,12 @@ export class DashboardComponent implements OnInit {
   constructor(private htmlElement: ElementRef, private dentalService: DentalServiceService) {}
 
   ngOnInit() {
-    setTimeout(this.showMainImageDelayed, 1000);
-    
 
     this.dentalService.getDentalServiceData().subscribe(data => {
       let counter = 0;
       data.forEach(service => {
         counter++
-        this.texts.push({id: counter, serviceId: service.id, value: service.title});
+        this.texts.push({id: counter, serviceId: service.id, service: service});
       });
       this.currentTextInTextSlide = this.texts[0];
 
@@ -33,12 +31,6 @@ export class DashboardComponent implements OnInit {
     });
   }
 
-
-
-  showMainImageDelayed() {
-    document.getElementById("mainsmile").classList.remove("hide");
-    document.getElementById("mainsmile").classList.add("show");
-  }
 
 
   onCircleClick(element) {
@@ -69,7 +61,7 @@ export class DashboardComponent implements OnInit {
     clearInterval(this.timer);
     // start counting from 30 seconds
     this.counter = 0;
-    this.timer = setInterval(() => this.runTimer(texts), 3000);
+    this.timer = setInterval(() => this.runTimer(texts), 5000);
   }
 
 

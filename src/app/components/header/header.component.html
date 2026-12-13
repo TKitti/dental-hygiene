@@ -13,9 +13,18 @@
     <div class="clock-container">
       <img class="header-info-icon" src="./../../../assets/clock.png" alt="clock">
       <div class="hours-container">
-        <p>Péntek</p>
+        <p>{{ 'friday' | t }}</p>
         <p>15:00 - 21:00</p>
       </div>
     </div>
   </div>
+
+  <a
+    class="booking-button"
+    href="https://dentalhygiene-by-nikolett-simon.salonic.hu/"
+    target="_blank"
+    rel="noopener"
+  >{{ 'booking' | t }}</a>
+
+  <app-language-switcher class="header-language"></app-language-switcher>
 </header>

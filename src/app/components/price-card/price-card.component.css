@@ -1,10 +1,16 @@
+:host {
+  display: flex;
+  flex: 1;
+}
+
 .container {
   display: flex;
   flex-direction: column;
   align-items: center;
+  flex: 1;
 }
 
-.container:hover {
+.clickable:hover {
   cursor: pointer;
 }
 
@@ -16,10 +22,15 @@
 .service {
   text-align: center;
   color: #d4ab41;
-  margin: 10px 0;
-  font-size: 1.2rem;
+  margin: 12px 0;
+  font-size: 1.1rem;
+  line-height: 1.4;
 }
 
+/* pushed to the bottom so prices line up across cards */
 .price {
+  margin-top: auto;
   color: #8a888b;
+  font-weight: bold;
+  font-size: 1.1rem;
 }

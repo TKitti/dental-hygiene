@@ -2,7 +2,9 @@
   {
     "id": "teeth-cleaning",
     "title": "Fogkőeltávolítás",
+    "title_en": "Tartar removal",
     "content": "Étkezés során a fogak, fogpótlások és a protézisek felszínén kialakul egy vékony, színtelen, szabad szemmel alig látható plakkréteg. Ez nagyrészt feloldódott ételmaradékból áll és kitűnő táptalaj a baktériumok számára. A plakk idővel elmeszesedik, ezt nevezzük fogkőnek. A fogkő nem csak esztétikailag zavaró, hanem súlyos fogágybetegségek elindítója is lehet. Az íny begyulladását okozza, vörössé válik, megduzzad, majd étkezés során, fogmosáskor, később spontán is vérezni kezd. Ha a fogkő nem kerül időben eltávolításra, és folyamatosan fenntartja a fogíny gyulladását, akkor az íny idővel visszahúzódik. A gyulladás ráterjed az állkapocscsontokra, amely a fog meglazulásához, elvesztéséhez vezethet. Bármilyen alaposan is mossuk és fogselymezzük fogainkat, mindig lesznek nehezen elérhető területek. A professzionális fogkőeltávolítás segítségével a fogak tökéletesen megtisztíthatók. Pácienseimnek legalább évente két alkalommal ajánlom a fogkőeltávolítást, így megelőzhető az ínygyulladás és a fogágybetegség kialakulása.",
+    "content_en": "While eating, a thin, colourless layer of plaque, barely visible to the naked eye, forms on the surface of teeth, dental restorations and dentures. It consists largely of dissolved food residue and is an ideal breeding ground for bacteria. Over time, plaque calcifies; this is what we call tartar. Tartar is not only unsightly, it can also trigger serious gum disease. It inflames the gums: they turn red, swell, and start to bleed when eating or brushing, and later even on their own. If tartar is not removed in time and keeps the gums constantly inflamed, the gums gradually recede. The inflammation then spreads to the jawbone, which can lead to teeth loosening and eventually being lost. However thoroughly we brush and floss, there will always be areas that are hard to reach. Professional tartar removal cleans the teeth perfectly. I recommend tartar removal to my patients at least twice a year, as it helps prevent gingivitis and gum disease.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-2.jpg",
     "imageSrcForMainPage": "../../../assets/teeth-cleaning.png",
     "beforeImageSrc": "../../../assets/cleaning-before.jpg",
@@ -11,7 +13,9 @@
   {
     "id": "airflow",
     "title": "Airflow",
+    "title_en": "Airflow",
     "content": "Az airflow fogpolírozás a legjobb módja annak, hogy eltávolítsuk a dohányzás, vörösbor, tea vagy kávé okozta foltokat és elszíneződéseket a fogak felszínéről. Az eljárás fehéríti a fogakat, közben alaposan tisztít. Az airflow technológia lényege, hogy szódabikarbónát, vizet és levegőt fújunk nagy nyomáson a fogakra. Ez az eljárás az eddigi leggyengédebb és leggyorsabb fogpolírozási technika. A légfújással végzett polírozás azért is jó választás, mert a makacs, csúnya foltok mellett hatékonyan eltávolít minden baktériumot a szájban. Mivel ez a módszer nem igényel hőt vagy a fogak rezgetését, az airflow polírozás ideális azok számára is, akik érzékeny fogakkal szenvednek.",
+    "content_en": "Airflow polishing is the best way to remove stains and discolouration caused by smoking, red wine, tea or coffee from the surface of the teeth. The procedure whitens the teeth while cleaning them thoroughly. Airflow technology works by spraying a mixture of sodium bicarbonate, water and air onto the teeth at high pressure. It is the gentlest and fastest tooth polishing technique available today. Air polishing is also a great choice because, besides removing stubborn, unsightly stains, it effectively removes bacteria from the mouth. As the method uses no heat or vibration, airflow polishing is also ideal for people with sensitive teeth.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-4.jpg",
     "imageSrcForMainPage": "../../../assets/airflow.png",
     "beforeImageSrc": "",
@@ -20,7 +24,9 @@
   {
     "id": "hyaluronic-acid-treatment",
     "title": "Hyaluronsavas kezelés",
+    "title_en": "Hyaluronic acid treatment",
     "content": "A hyaluronsav az emberi szervezetben természetesen előfordul, megtalálható a szájnyálkahártya állományában is. A sejtközi állomány nélkülözhetetlen építő eleme. Hiányában vagy alacsony szintje esetén a szövetek sérülékenyebbek, lassabban gyógyulnak, nagyobb a gyulladásra való hajlam. Tehát a szájnyálkahártyán történő alkalmazása elsősorban a sebgyógyulás felgyorsítása, fájdalomcsillapítás és gyulladáscsökkentés érdekében történik. Különösen alkalmas a parodontális betegségek akut állapotának kezelésére. A hyaluronsav csökkenti az ínyvérzést és a duzzanatot, valamint serkenti a fogíny regenerációját.",
+    "content_en": "Hyaluronic acid occurs naturally in the human body, including in the tissue of the oral mucosa. It is an essential building block of the tissue between cells. When it is missing or its level is low, tissues become more vulnerable, heal more slowly and are more prone to inflammation. Applied to the oral mucosa, it is therefore used mainly to speed up wound healing, relieve pain and reduce inflammation. It is particularly suitable for treating acute stages of periodontal disease. Hyaluronic acid reduces gum bleeding and swelling, and stimulates the regeneration of the gums.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-5.jpg",
     "imageSrcForMainPage": "../../../assets/hyaluron.png",
     "beforeImageSrc": "",
@@ -29,7 +35,9 @@
   {
     "id": "whitening",
     "title": "Professzionális fogfehérítés",
+    "title_en": "Professional teeth whitening",
     "content": "A dohányzás, a kávé, a tea, és a mai élelmiszerekben nagy mennyiségben előforduló mesterséges színezőanyagok illetve bizonyos gyógyszerek a fogak elszíneződését okozzák. Ki ne szeretne egy önbizalmat sugárzó, megnyerő mosolyt, esztétikus, fehéren ragyogó fogsort? A fogászati kezelésektől félő pácienseknek fontos tudni, hogy a fogfehérítés egy kifejezetten esztétikai kezelés, és nem fogorvosi beavatkozás. Teljesen biztonságos kezelés, amely nem károsítja a fogzománcot. Lényege a biztonság és a hatékonyság. A professzionális fogfehérítés hatékonyságára és eredményére garancia a szakember felügyelete mellett történő kezelés. A kezelés során nagy hatékonyságú fehérítő anyagot juttatunk a fogak felületére, amely oxidáció útján bontja a fogak elszíneződéséért felelős festékanyagok makromolekuláit. Rendelőnkben a legmodernebb fogfehérítő anyagokat használjuk, amellyel gyors és rendkívül látványos eredmény érhető el kíméletesen.",
+    "content_en": "Smoking, coffee, tea, the artificial colourings found in large amounts in today's food, and certain medications all cause teeth to discolour. Who wouldn't want a confident, winning smile and beautiful, gleaming white teeth? Patients who are anxious about dental treatment should know that teeth whitening is a purely cosmetic treatment, not a dental procedure. It is a completely safe treatment that does not damage tooth enamel; safety and effectiveness are at its core. Treatment carried out under professional supervision guarantees the effectiveness and results of professional whitening. During the treatment, a highly effective whitening agent is applied to the surface of the teeth, which breaks down, through oxidation, the pigment molecules responsible for discolouration. In our practice we use the most modern whitening agents, which deliver fast and remarkably visible results while being gentle on the teeth.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-1.jpg",
     "imageSrcForMainPage": "../../../assets/whitening.png",
     "beforeImageSrc": "../../../assets/whitening-before.jpg",
@@ -38,7 +46,9 @@
   {
     "id": "dental-enamel-protective-treatment",
     "title": "Fogzománcvédő kezelés",
+    "title_en": "Enamel protection treatment",
     "content": "Tooth Mousse: megszünteti a fogak érzékenységét, emellett mineralizál, így használatát javasoljuk fogfehérítés és fogkőeltávolítás után is. Helyreállítja a szájüreg ásványianyag-egyensúlyát, fokozza a nyáltermelést, amely szájszárazságnál igen jelentős. Védelmet nyújt a fogszuvasodással szemben. Gyermekeknek és felnőtteknek egyaránt ajánljuk.",
+    "content_en": "Tooth Mousse relieves tooth sensitivity and also remineralises the teeth, so we recommend it after teeth whitening and tartar removal as well. It restores the mineral balance of the mouth and increases saliva production, which is especially important for people with a dry mouth. It also protects against tooth decay. We recommend it for children and adults alike.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-1.jpg",
     "imageSrcForMainPage": "../../../assets/tooth-mousse.png",
     "beforeImageSrc": "",
@@ -47,7 +57,9 @@
   {
     "id": "sensitive-teeth-treatment",
     "title": "Fogérzékenységet csökkentő fognyaki kezelés",
+    "title_en": "Treatment for sensitive tooth necks",
     "content": "Az íny a visszahúzodása során, a fog nyaki részéről a gyökér irányába húzodik. Ez történhet genetikai, fogrendellenességbeli, vagy akár helytelen fogmosási okból adódóan is. Mivel a gyökér felszínét nem borítja zománc réteg, csak egy vékony cement réteg, így fognyaki érzékenységet, valamint hideg-meleg, savas ételek, italok fogyasztásakor jelentkező fájdalmat eredményezhet. A fájdalmat fogmosás is kiválthatja, így a páciens elkerüli az adott terület tisztítását, amely lepedék felhalmozodást ezáltal ínygyulladást eredményez. Ezeket az érzékeny fognyaki területeket, kezdeti stádiumban elég egy vékony lakkréteggel bevonni, amely akár fél évig is lezárja az érzékenységet.",
+    "content_en": "As the gums recede, they pull back from the neck of the tooth towards the root. This can happen for genetic reasons, because of dental irregularities, or even as a result of incorrect brushing. Since the root surface is not covered by enamel, only by a thin layer of cementum, this can cause sensitivity at the neck of the tooth and pain when eating or drinking anything cold, hot or acidic. Brushing can also trigger the pain, so patients tend to avoid cleaning that area, which leads to plaque build-up and, in turn, gum inflammation. In the early stages, it is enough to coat these sensitive areas with a thin layer of varnish, which can seal off the sensitivity for up to six months.",
     "imageSrcForDetail": "../../../assets/teeth-model-img-6.jpg",
     "imageSrcForMainPage": "../../../assets/sensitive-teeth.png",
     "beforeImageSrc": "",

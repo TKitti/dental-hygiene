@@ -1,21 +1,24 @@
 [
   {
     "id": "package-whitening-cleaning",
-    "service": "Fehérítés + fogkőeltávolítás", 
+    "service": "Fehérítés + fogkőeltávolítás",
+    "service_en": "Whitening + tartar removal",
     "price": "80.000",
     "icon": "tooth-icon-5.png",
     "hasServiceDescription": false
   },
   {
     "id": "package-airflow-cleaning",
-    "service": "Airflow + fogkőeltávolítás", 
-    "price": "25.000",
+    "service": "Airflow + fogkőeltávolítás",
+    "service_en": "Airflow + tartar removal",
+    "price": "32.000",
     "icon": "tooth-icon-2.png",
     "hasServiceDescription": false
   },
   {
-    "id": "package-whitening-cleaning",
-    "service": "Otthoni sínes fogfehérítés (2x egyéni fogfehérítő sín, 2x1.2 ml fogfehérítő anyag)", 
+    "id": "package-home-whitening",
+    "service": "Otthoni sínes fogfehérítés (2x egyéni fogfehérítő sín, 2x1.2 ml fogfehérítő anyag)",
+    "service_en": "At-home tray whitening (2 custom whitening trays, 2 × 1.2 ml whitening gel)",
     "price": "70.000",
     "icon": "tooth-icon-1.png",
     "hasServiceDescription": false

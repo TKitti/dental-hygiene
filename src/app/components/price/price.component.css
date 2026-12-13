@@ -1,24 +1,30 @@
 .price-card-container {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   flex-wrap: wrap;
-  width: 80%;
+  gap: 24px;
+  width: 90%;
+  max-width: 1200px;
   margin: 40px auto;
 }
 
+/* every card has the same fixed width and the same minimum height,
+   so cards line up within a row and across both lists */
 .price-card {
-  margin: 0 15px 10px 15px;
+  display: flex;
   list-style-type: none;
-  width: 250px;
+  width: 260px;
+  min-height: 250px;
   background-color: #fff3e6;
-  padding: 20px;
+  padding: 24px 20px;
   border-radius: 15px;
-  transition: transform .2s; /* Animation */
+  transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .price-card:hover {
-  transform: scale(1.2);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px 0 rgb(68 54 45 / 15%);
 }
 
 .packages {
@@ -26,6 +32,7 @@
   text-transform: uppercase;
   font-size: 1.5rem;
   text-align: center;
+  margin-top: 20px;
 }
 
 
@@ -34,9 +41,5 @@
 @media screen and (min-width:768px) {
   .sidenav {
     display: none;
-  }
-
-  .price-card-container {
-    width: 90%;
   }
 }

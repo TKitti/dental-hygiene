@@ -9,10 +9,12 @@
   
   <div id="sidenav-links" class="hide-nav-links">
     <ul>
-      <li (click)="toggleNavMenu()"><a class="link" href="#about">rólam</a></li>
-      <li (click)="toggleNavMenu()"><a class="link" href="#services">szolgáltatások</a></li>
-      <li (click)="toggleNavMenu()"><a class="link" [routerLink]="['/price']">árak</a></li>
-      <li (click)="toggleNavMenu()"><a class="link" href="#contact">kapcsolat</a></li>
+      <li (click)="toggleNavMenu()"><a class="link" href="#about">{{ 'nav.about' | t }}</a></li>
+      <li (click)="toggleNavMenu()"><a class="link" href="#services">{{ 'nav.services' | t }}</a></li>
+      <li (click)="toggleNavMenu()"><a class="link" [routerLink]="['/price']">{{ 'nav.prices' | t }}</a></li>
+      <li (click)="toggleNavMenu()"><a class="link" href="#contact">{{ 'nav.contact' | t }}</a></li>
+      <li (click)="toggleNavMenu()"><a class="link" href="https://dentalhygiene-by-nikolett-simon.salonic.hu/" target="_blank" rel="noopener">{{ 'booking' | t }}</a></li>
+      <li class="language-item"><app-language-switcher></app-language-switcher></li>
     </ul>
 
 
@@ -26,7 +28,7 @@
         <div class="clock-container">
           <img class="header-info-icon" src="./../../../assets/clock.png" alt="clock">
           <div class="hours-container">
-            <p>Péntek</p>
+            <p>{{ 'friday' | t }}</p>
             <p>15:00 - 21:00</p>
           </div>
         </div>

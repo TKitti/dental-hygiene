@@ -1,0 +1,19 @@
+<div class="language-switcher">
+  <button
+    type="button"
+    lang="hu"
+    aria-label="Magyar"
+    [class.active]="language.current === 'hu'"
+    [attr.aria-pressed]="language.current === 'hu'"
+    (click)="language.setLanguage('hu')"
+  >HU</button>
+  <span class="divider">|</span>
+  <button
+    type="button"
+    lang="en"
+    aria-label="English"
+    [class.active]="language.current === 'en'"
+    [attr.aria-pressed]="language.current === 'en'"
+    (click)="language.setLanguage('en')"
+  >EN</button>
+</div>

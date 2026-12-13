@@ -9,15 +9,15 @@ export class FooterComponent implements OnInit {
   infoOpeningHours = { 
     image: "clock",
     imageSrc: "../../../assets/clock.png",
-    firstLine: "Nyitvatartás", 
-    secondLine: "Péntek", 
+    firstLine: "footer.hours", 
+    secondLine: "friday", 
     thirdLine: "15:00 - 21:00" 
   }
 
   infoPhone = { 
     image: "phone",
     imageSrc: "../../../assets/phone.png",
-    firstLine: "Hívj minket!", 
+    firstLine: "footer.call", 
     secondLine: "+36 30 207 0712", 
     thirdLine: "" 
   }
@@ -25,7 +25,7 @@ export class FooterComponent implements OnInit {
   infoEmail = { 
     image: "email",
     imageSrc: "../../../assets/email.png",
-    firstLine: "Írj nekünk!", 
+    firstLine: "footer.write", 
     secondLine: "dentalhygiene.budapest@gmail.com", 
     thirdLine: "" 
   }

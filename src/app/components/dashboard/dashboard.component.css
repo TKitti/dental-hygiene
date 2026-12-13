@@ -41,23 +41,12 @@
   margin-right: 5%;
 }
 
-#image-container:hover {
-  transform: translate(-10px, -10px);
-}
-
 #image-container img {
   border-radius: 0 0 30% 30%;
   max-width: 100%;
   height: auto;
   margin-bottom: -1em;
-}
-
-.hide {
-  display: none;
-}
-
-.show {
-  display: block;
+  animation: fade-up .8s ease .2s both;
 }
 
 #wave {
@@ -85,20 +74,24 @@
   height: 15px;
   width: 15px;
   cursor: pointer;
-  opacity: 0.5;
+  opacity: 0.35;
+  transition: opacity .3s ease, transform .3s ease;
 }
 
 .activeCircle {
   opacity: 1;
+  transform: scale(1.15);
 }
 
 
-@keyframes slidein-right {
-  0% {
-    transform: translateX(100%);
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
   }
-  100% {
-    transform: translateX(0);
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 .service-text {
@@ -106,6 +99,7 @@
   color: #8a888b;
   text-transform: uppercase;
   font-size: 1.5rem;
+  animation: fade-up .5s ease both;
 }
 
 .service-details-button {
@@ -120,12 +114,34 @@
   text-transform: uppercase;
   font-weight: bold;
   font-size: 18px;
+  transition: background .2s ease, color .2s ease;
 }
 
 .service-details-button:hover {
   background: #fff;
   color: #8a888b;
   cursor: pointer;
+}
+
+.booking-button {
+  display: inline-block;
+  align-self: flex-start;
+  background: #d4ab41;
+  border-radius: 25px;
+  box-shadow: 0 2px 4px 0 rgb(68 54 45 / 50%);
+  color: #fff;
+  padding: 12px 28px;
+  margin-top: 30px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 18px;
+  transition: background .2s ease, color .2s ease;
+}
+
+.booking-button:hover {
+  background: #fff;
+  color: #d4ab41;
 }
 
 
@@ -154,7 +170,7 @@
   
   .nav-links li {
     list-style-type: none;
-    padding-right: 30px;
+    padding-right: 10px;
     text-transform: uppercase;
   }
   
@@ -163,12 +179,13 @@
     font-size: 1.3rem;
     text-decoration: none;
     color: #8a888b;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: background .2s ease;
   }
-  
+
   .nav-links li a:hover {
     background: white;
-    padding: 15px;
-    border-radius: 25px;
   }
 
   .circle {
@@ -182,6 +199,10 @@
 
   .service-details-button {
     font-size: 1.1rem;
+  }
+
+  .booking-button {
+    font-size: 1.3rem;
   }
 }
 

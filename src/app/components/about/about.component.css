@@ -1,68 +1,66 @@
 #about {
   background-image: url('../../../assets/background-with-bubbles-1.png');
   background-repeat: no-repeat;
-  background-attachment: fixed;  
+  background-attachment: fixed;
   background-size: cover;
   border-radius: 50% 50% 50% 50% / 3% 3% 3% 3%;
   color: #8a888b;
   font-size: 1.2rem;
-}
-
-.about-left {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 6% 8%;
-}
-
-.about-left-text {
-  background: bisque;
-  padding: 30px 30px 30px 55px;
-  margin-bottom: 50px;
-}
-
-.about-left-text:hover {
-  transform: translate(-10px, -10px);
-}
-
-.upper {
-  border-radius: 68% 53% 37% 53% / 72% 86% 83% 81%;
-}
-
-.bottom {
-  border-radius: 68% 61% 37% 60% / 67% 86% 83% 78%;
-}
-
-.about-right {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 5% 0;
-}
-
-.about-right img {
-  width: 70%;
-  height: auto;
-}
-
-.about-right p {
-  margin: 0;
+  padding: 50px 16px;
 }
 
 .beautiful-smile-text {
-  padding: 15px;
   text-align: center;
+  font-size: 1.5em;
+  font-style: italic;
+  margin-bottom: 40px;
 }
 
-.niki-name {
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+}
+
+.person-photo {
+  width: 70%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px 0 rgb(68 54 45 / 15%);
+}
+
+.person-name {
+  margin-top: 20px;
   font-weight: bold;
   color: #d4ab41;
   font-size: 1.5em;
+  text-align: center;
 }
 
-.niki-profession {
+.person-profession {
+  margin-bottom: 25px;
   text-align: center;
+}
+
+.person-text {
+  width: 100%;
+  background: rgb(255 255 255 / 75%);
+  border-left: 4px solid #d4ab41;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px 0 rgb(68 54 45 / 10%);
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  line-height: 1.6;
 }
 
 
@@ -71,36 +69,17 @@
 /* ===================== 768px or wider screen =============================== */
 @media screen and (min-width:768px) {
   #about {
-    display: flex;
-    justify-content: space-around;
+    padding: 70px 5%;
   }
 
-  .about-left {
-    width: 50%;
-    padding: 6 8%;
+  .team {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5%;
   }
 
-  .about-right {
-    display: block;
-    width: 50%;
-    padding: 5% 0;
-  }
-
-  .beautiful-smile-text {
-    padding: 15px 0;
-    text-align: left;
-  }
-
-  .niki-profession {
-    text-align: left;
-  }
-}
-
-
-/* ===================== 1024px or wider screen =============================== */
-@media screen and (min-width:1024px) {
-  .about-left {
-    width: 50%;
-    padding: 0 8%;
+  .person {
+    flex: 1 1 0;
   }
 }

@@ -1,12 +1,21 @@
 <div id="about">
-  <div class="about-left">
-    <p class="about-left-text upper">2018 óta dolgozom az esztétikai fogászat keretein belül klinikai fogászati higiénikusként. Célom, hogy nem csak ragyogóan szép, de egyben egészséges mosolyt varázsoljak pácienseim számára.</p>
-    <p class="about-left-text bottom">Mindezt a legmodernebb technológiák segítségével valósítom meg. Fontos számomra, hogy pácienseim maximális elégedettséggel távozzanak és minél nagyobb kedvvel térjenek vissza hozzám.</p>
-  </div>
-  <div class="about-right">
-    <img id="niki" src="../../../assets/niki.png" alt="image">
-    <p class="beautiful-smile-text">"Ahol a gyönyörű mosoly kezdődik"</p>
-    <p class="niki-name">Simon Nikolett</p>
-    <p class="niki-profession">dentálhigiénikus, szájápolási szaktanácsadó</p>
+  <p class="beautiful-smile-text">{{ 'about.tagline' | t }}</p>
+
+  <div class="team">
+    <div class="person">
+      <img class="person-photo" src="../../../assets/niki.png" alt="Simon Nikolett">
+      <p class="person-name">Simon Nikolett</p>
+      <p class="person-profession">{{ 'about.niki.profession' | t }}</p>
+      <p class="person-text">{{ 'about.niki.text1' | t }}</p>
+      <p class="person-text">{{ 'about.niki.text2' | t }}</p>
+    </div>
+
+    <div class="person">
+      <!-- TODO: replace with the colleague's own photo -->
+      <img class="person-photo" src="../../../assets/niki.png" alt="Kolléga">
+      <p class="person-name">{{ 'about.colleague.name' | t }}</p>
+      <p class="person-profession">{{ 'about.colleague.profession' | t }}</p>
+      <p class="person-text">{{ 'about.colleague.text' | t }}</p>
+    </div>
   </div>
 </div>

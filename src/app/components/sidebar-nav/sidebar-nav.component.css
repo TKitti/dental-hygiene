@@ -77,6 +77,13 @@ nav {
   text-align: center;
 }
 
+.language-item {
+  display: flex;
+  justify-content: center;
+  padding: 3%;
+  font-size: 1.3rem;
+}
+
 #sidenav-links .link:hover {
   background: #d4ab41;
   color: #8a888b;
@@ -127,11 +134,12 @@ nav {
 
 .icon-container {
   margin-right: 15px;
-  transition: transform .2s; /* Animation */
+  transition: transform .2s ease, opacity .2s ease;
 }
 
 .icon-container:hover {
-  transform: scale(1.2);
+  transform: translateY(-2px);
+  opacity: .8;
 }
 
 .icon {

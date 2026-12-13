@@ -8,6 +8,7 @@
 
 
 .service-card {
+  display: flex;
   margin-bottom: 70px;
   list-style-type: none;
   width: 100%;
@@ -22,12 +23,15 @@
 
   .service-card-container {
     display: flex;
-    justify-content: space-around;
-    align-items: center;
+    justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
+    gap: 0 5%;
+    padding: 0 5%;
   }
 
   .service-card {
-    max-width: 400px;
+    width: 380px;
+    max-width: 100%;
   }
 }

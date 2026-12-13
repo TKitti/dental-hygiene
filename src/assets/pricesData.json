@@ -2,6 +2,7 @@
   {
     "id": "consultation",
     "service": "Konzultáció (teljes körű szájápolási szaktanácsadás)",
+    "service_en": "Consultation (comprehensive oral care advice)",
     "price": "5.000",
     "icon": "tooth-icon-6.png",
     "hasServiceDescription": false
@@ -9,6 +10,7 @@
   {
     "id": "whitening",
     "service": "Professzionális fogfehérítés (polírozás és fehérítés)",
+    "service_en": "Professional teeth whitening (polishing and whitening)",
     "price": "80.000",
     "icon": "tooth-icon-1.png",
     "hasServiceDescription": true
@@ -16,6 +18,7 @@
   {
     "id": "teeth-cleaning",
     "service": "Professzionális fogkőeltávolítás",
+    "service_en": "Professional tartar removal",
     "price": "20.000",
     "icon": "tooth-icon-5.png",
     "hasServiceDescription": true
@@ -23,6 +26,7 @@
   {
     "id": "teeth-cleaning-under-age-14",
     "service": "Professzionális fogkőeltávolítás 14 év alatt (plakkfestés, polírozás, fogmosási tanácsadás)",
+    "service_en": "Professional tartar removal for children under 14 (plaque disclosing, polishing, brushing advice)",
     "price": "10.000",
     "icon": "tooth-icon-7.png",
     "hasServiceDescription": false
@@ -30,6 +34,7 @@
   {
     "id": "airflow",
     "service": "Airflow",
+    "service_en": "Airflow",
     "price": "10.000",
     "icon": "tooth-icon-2.png",
     "hasServiceDescription": true
@@ -37,14 +42,15 @@
   {
     "id": "hyaluronic-acid-treatment",
     "service": "Hyaluronsavas kezelés",
+    "service_en": "Hyaluronic acid treatment",
     "price": "8.000",
     "icon": "tooth-icon-4.png",
     "hasServiceDescription": true
   },
-
   {
     "id": "dental-enamel-protective-treatment",
     "service": "Fogzománcvédő kezelés",
+    "service_en": "Enamel protection treatment",
     "price": "15.000",
     "icon": "tooth-icon-2.png",
     "hasServiceDescription": true
@@ -52,6 +58,7 @@
   {
     "id": "sensitive-teeth-treatment",
     "service": "Fogérzékenységet csökkentő fognyaki kezelés",
+    "service_en": "Treatment for sensitive tooth necks",
     "price": "15.000",
     "icon": "tooth-icon-3.png",
     "hasServiceDescription": true

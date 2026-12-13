@@ -4,15 +4,15 @@
 
 <div class="container">
   <div *ngIf="currentService">
-    <p class="title">{{ currentService.title }}</p>
+    <p class="title">{{ currentService | localize:'title' }}</p>
 
     <div class="sub-container">
       <div class="image-container">
         <img src="{{ currentService.imageSrcForDetail }}" alt="service">
       </div>
       <div class="content-container">
-        <p class="content">{{ currentService.content }}</p>
-        <a class="prices-button" [routerLink]="['/price']">árak</a>
+        <p class="content">{{ currentService | localize:'content' }}</p>
+        <a class="prices-button" [routerLink]="['/price']">{{ 'prices' | t }}</a>
       </div>
     </div>
 

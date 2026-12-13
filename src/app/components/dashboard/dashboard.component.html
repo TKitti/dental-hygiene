@@ -5,10 +5,10 @@
   <div class="left-side-content">
     <ul class="nav-links">
       <!--<li><a href="#banner">kezdőlap</a></li>-->
-      <li><a href="#about">rólam</a></li>
-      <li><a href="#services">szolgáltatások</a></li>
-      <li><a [routerLink]="['/price']">árak</a></li>
-      <li><a href="#contact">kapcsolat</a></li>
+      <li><a href="#about">{{ 'nav.about' | t }}</a></li>
+      <li><a href="#services">{{ 'nav.services' | t }}</a></li>
+      <li><a [routerLink]="['/price']">{{ 'nav.prices' | t }}</a></li>
+      <li><a href="#contact">{{ 'nav.contact' | t }}</a></li>
     </ul>
 
     <div id="text-slide" *ngIf="texts">
@@ -21,16 +21,24 @@
         <li value="6"><div id="6" class="circle6 circle"></div></li>
       </ol>
 
-      <p class="service-text" *ngIf="currentTextInTextSlide">{{ currentTextInTextSlide.value }}</p>
+      <!-- single-item ngFor re-creates the element on change, so the fade-in replays -->
+      <p class="service-text" *ngFor="let current of [currentTextInTextSlide]">{{ current?.service | localize:'title' }}</p>
       <button 
         class="service-details-button" 
         *ngIf="currentTextInTextSlide" 
         [routerLink]="['/service', currentTextInTextSlide.serviceId]"
-      >részletek</button>
+      >{{ 'details' | t }}</button>
     </div>
+
+    <a
+      class="booking-button"
+      href="https://dentalhygiene-by-nikolett-simon.salonic.hu/"
+      target="_blank"
+      rel="noopener"
+    >{{ 'booking' | t }}</a>
   </div>
   <div id="image-container">
-    <img id="mainsmile" class="hide" src="./../../../assets/teeth-model-img-3-transparent.png" alt="smile">
+    <img id="mainsmile" src="./../../../assets/teeth-model-img-3-transparent.png" alt="smile">
   </div>
   
 </div>

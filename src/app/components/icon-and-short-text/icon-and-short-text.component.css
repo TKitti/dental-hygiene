@@ -1,30 +1,38 @@
+/* fixed basis so the three footer boxes are the same size */
+:host {
+  display: flex;
+  flex: 0 1 400px;
+  min-width: 0;
+}
+
 .container {
   display: flex;
   align-items: center;
-  margin: 20px;
-  background-color: bisque;
-  padding: 20px;
-  border-radius: 55% 53% 48% 47% / 75% 86% 49% 83%;
-}
-
-.container:hover {
-  transform: translate(-10px, -10px);
+  flex: 1;
+  min-width: 0;
+  margin: 16px;
+  background-color: #fff;
+  padding: 20px 24px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px 0 rgb(68 54 45 / 10%);
 }
 
 .icon {
-  height: 3.5rem;
-  width: 3.5rem;
-  margin-right: 10px;
+  flex-shrink: 0;
+  height: 3rem;
+  width: 3rem;
+  margin-right: 14px;
 }
 
 .text-container {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .main-text {
-  margin: 0 0 20px 0;
-  font-size: 2em;
+  margin: 0 0 12px 0;
+  font-size: 1.8em;
   color: #d4ab41;
 }
 
@@ -32,14 +40,14 @@
   margin: 0;
   font-size: 1rem;
   color: #8a888b;
+  overflow-wrap: anywhere;
 }
 
 
 
-/* ===================== 1024px or wider screen =============================== */
+/* ===================== 480px or wider screen =============================== */
 @media screen and (min-width:480px) {
   .text {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
   }
 }
-

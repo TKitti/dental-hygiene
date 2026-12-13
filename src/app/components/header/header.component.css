@@ -32,6 +32,11 @@ header p {
   display: none;
 }
 
+.booking-button,
+.header-language {
+  display: none;
+}
+
 
 
 
@@ -40,6 +45,40 @@ header p {
   .logo {
     width: auto;
     height: 5.5rem;
+  }
+}
+
+
+
+/* ===================== 768px or wider screen =============================== */
+@media screen and (min-width:768px) {
+  .booking-button {
+    display: inline-block;
+    align-self: center;
+    flex-shrink: 0;
+    margin: 0 20px;
+    background: #d4ab41;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px 0 rgb(68 54 45 / 50%);
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background .2s ease, color .2s ease;
+  }
+
+  .booking-button:hover {
+    background: #fff;
+    color: #d4ab41;
+  }
+
+  .header-language {
+    display: block;
+    align-self: center;
+    flex-shrink: 0;
+    margin-right: 20px;
   }
 }
 
@@ -97,7 +136,7 @@ header p {
 
 /* ===================== 1400px or wider screen =============================== */
 @media screen and (min-width:1400px) {
-  .header-info-container {
+  .header-language {
     margin-right: 5%
   }
 }

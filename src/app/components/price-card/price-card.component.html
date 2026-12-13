@@ -1,11 +1,12 @@
 <div 
-  class="container" 
+  class="container"
+  [class.clickable]="priceInfo.hasServiceDescription"
   id="{{ priceInfo.id }}" 
   [routerLink]="priceInfo.hasServiceDescription ? ['/service', priceInfo.id] : []"
 >
 
   <img src="../../../assets/{{ priceInfo.icon }}" class="tooth-icon" alt="tooth">
-  <p class="service">{{ priceInfo.service }}</p>
-  <p class="price">{{ priceInfo.price }},- Ft</p>
+  <p class="service">{{ priceInfo | localize:'service' }}</p>
+  <p class="price">{{ priceInfo.price | price }}</p>
   
 </div>

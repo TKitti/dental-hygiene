@@ -21,6 +21,8 @@ import { PriceComponent } from './components/price/price.component';
 import { PriceCardComponent } from './components/price-card/price-card.component';
 import { FooterComponent } from './components/footer/footer.component';
 import { NavigationBarComponent } from './components/navigation-bar/navigation-bar.component';
+import { LanguageSwitcherComponent } from './components/language-switcher/language-switcher.component';
+import { TranslatePipe, LocalizePipe, PricePipe } from './i18n/translate.pipe';
 
 
 @NgModule({
@@ -40,7 +42,11 @@ import { NavigationBarComponent } from './components/navigation-bar/navigation-b
     PriceComponent,
     PriceCardComponent,
     FooterComponent,
-    NavigationBarComponent
+    NavigationBarComponent,
+    LanguageSwitcherComponent,
+    TranslatePipe,
+    LocalizePipe,
+    PricePipe
   ],
   imports: [
     BrowserModule,

@@ -13,6 +13,6 @@
 
 
 <div class="service-container">
-  <p class="title">{{ serviceInfo.title }}</p>
-  <a class="details-button" id="{{ serviceInfo.id }}" [routerLink]="['/service', serviceInfo.id]">részletek</a>
+  <p class="title">{{ serviceInfo | localize:'title' }}</p>
+  <a class="details-button" id="{{ serviceInfo.id }}" [routerLink]="['/service', serviceInfo.id]">{{ 'details' | t }}</a>
 </div>
